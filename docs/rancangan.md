@@ -1,4 +1,7 @@
-# 2. Rancangan struct
+## 1. Flowchart
+[Flowchart](https://drive.google.com/file/d/1keqYqSjbBOqlc4Yadht083K3Ulk_Yj8N/view?usp=sharing)
+
+## 2. Rancangan struct
 
 `Tanggal`
 - `hari`, `bulan`, `tahun` (int)
