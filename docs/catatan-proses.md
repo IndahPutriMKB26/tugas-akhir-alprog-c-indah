@@ -14,9 +14,8 @@
 
 ## Entri 3: Tahap 2, Kode non final
 - **Tanggal/tahap:** 3 Desember 2026, Tahap 2
-- **Pekerjaan:** [isi: fitur yang sudah jalan saat itu, mis. menu, tambah, lihat, cari, simpan/muat file]
-- **Kendala/keputusan:** [tulis satu kendala nyata yang kamu alami saat menulis kode, dengan gejala, dugaan penyebab, dan cara memperbaikinya]
-- **Perubahan:** [isi apa yang kamu ubah di kode]
+- **Kendala/keputusan:** Pada versi non-final, fitur pencarian lamaran masih membedakan huruf besar dan huruf kecil. Data instansi tersimpan sebagai "Telkom", tetapi pencarian dengan kata kunci "telkom" menampilkan "Tidak ada yang cocok".
+- **Perubahan:** Kata kunci serta salinan nama posisi dan instansi diubah menjadi huruf kecil dengan tolower sebelum dibandingkan. Data asli tidak berubah.
 
 ## Entri 4: Tahap 3, Pengujian dan perbaikan bug input
 - **Tanggal/tahap:** 4 Desember 2026, Tahap 3
