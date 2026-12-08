@@ -11,7 +11,7 @@ DeadlineRadar, menulis kode programnya, membuat dan menyebarkan survei di Google
 menggambar dan memperbaiki flowchart di draw.io, serta
 mencoba sendiri input salah dan menelusuri langkah algoritma dengan data contoh,
 dan cara saya memeriksa hasilnya adalah dengan mengompilasi dan menjalankan
-program, mencoba input yang salah (huruf, angka di luar rentang, 31 Februari),
+program, lalu saya juga memvalidasi kode program saya apakah berhasil dijalankan atau ada kesalahan kode, mencoba input yang salah (huruf, angka di luar rentang, 31 Februari),
 mencocokkan langkah algoritma dengan hasil di program, dan membandingkan
 flowchart dengan kode.
 
