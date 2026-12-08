@@ -1,4 +1,4 @@
-# Laporan Akhir: Deadliner, Pelacak Deadline Beasiswa dan Magang
+ # Laporan Akhir: Deadliner, Pelacak Deadline Beasiswa dan Magang
 
 ## 1. Analisis masalah
 Banyak orang mengikuti info beasiswa dan magang sekaligus. Infonya datang dari berbagai tempat, dan tiap peluang punya deadline dan tahapan yang berbeda. Karena tidak dicatat di satu tempat, ada deadline yang terlewat atau baru diingat saat waktunya sudah mepet. 
@@ -44,7 +44,7 @@ Saat dimulai, program memuat data dari `deadlineradar.txt` (`muatFile`) dan mena
 Variabel global: `jumlah` (data terisi) dan `idBerikut` (ID otomatis). Format file: `id|jenis|nama|instansi|hari|bulan|tahun|status|catatan`.
 
 ## 6. Pembagian fungsi
-| Fungsi |
+| Fungsi  | Fungsi  |
 |---|---|
 | 1. `bacaTeks`: baca teks satu baris | 14. `cariIndeksById`: linear search berdasarkan ID |
 | 2. `bacaInt`: baca angka dengan validasi rentang | 15. `simpanFile`: simpan data ke file |
@@ -64,19 +64,19 @@ Variabel global: `jumlah` (data terisi) dan `idBerikut` (ID otomatis). Format fi
 - **Insertion sort** untuk radar deadline terdekat.
 -  **Bubble sort** untuk menu urutkan (deadline atau instansi).
 - **Linear search** dipakai berdasarkan kata kunci nama atau instansi, dan berdasarkan ID.
--	
+
 ## 8. Pengujian
 | No. | Skenario / input | Hasil diharapkan | Hasil aktual | Status | Catatan |
 |---|---|---|---|---|---|
-| 1 | Alur normal: menu 1, jenis Magang, nama "Magang Backend", instansi "PT ALTO Network", deadline 13 hari lagi, lalu menu 2 | Data tersimpan dengan ID 1, tampil di daftar dengan status Belum Daftar dan sisa 13 hari | "Berhasil ditambahkan dengan ID 1." dan baris data tampil dengan sisa "13 hari" (lihat Output 1) | Berhasil | |
-| 2 | Menu 2 dan menu 9 saat belum ada data | Muncul "Belum ada data." tanpa error | "Belum ada data." muncul 2 kali, program tidak crash (lihat Output 2) | Berhasil | |
-| 3 | Menu 4, cari kata kunci "backend" | Data ditemukan, muncul "Ditemukan 1 data." | Baris "Magang Backend" tampil, lalu "Ditemukan 1 data." (lihat Output 3) | Berhasil | Pencarian tidak peka huruf besar/kecil |
-| 4 | Menu 4, cari kata kunci "ccc" | Muncul "Tidak ada yang cocok." | "Tidak ada yang cocok." (lihat Output 4) | Berhasil | |
-| 5 | Input 3 data urutan acak (deadline +18, +3, +11 hari), lalu menu 8 urut deadline | Urutan menjadi +3, +11, +18 | Urutan tampil B-dekat, C-tengah, A-jauh (lihat Output 5) | Berhasil | |
-| 6 | Menu diisi "12" lalu "abc" | Muncul pesan "Masukkan angka 0-9", program tetap jalan | Pesan "Input tidak valid. Masukkan angka 0-9." muncul 2 kali, menu tampil lagi (lihat Output 6) | Berhasil | |
-| 7 | Isi tanggal 31 Februari | Ditolak dengan "Tanggal tidak valid untuk bulan tersebut", diminta ulang | "Tanggal tidak valid untuk bulan tersebut. Ulangi." lalu tahun, bulan, tanggal diminta lagi (lihat Output 7) | Berhasil | Validasi kabisat ikut diuji |
-| 8 | Deadline besok | Label KRITIS (1h) | Kolom sisa waktu menampilkan "KRITIS (1h)" (lihat Output 8) | Berhasil | |
-| 9 | Tambah data, keluar (0), jalankan lagi, menu 2 | Data tadi masih ada | Data muncul kembali dari `deadlineradar.txt`, tampil di radar dan daftar (lihat Output 9) | Berhasil | |
+| 1 | Alur normal: menu 1, jenis Magang, nama "Magang Backend", instansi "PT ALTO Network", deadline 13 hari lagi, lalu menu 2 | Data tersimpan dengan ID 1, tampil di daftar dengan status Belum Daftar dan sisa 13 hari | "Berhasil ditambahkan dengan ID 1." dan baris data tampil dengan sisa "13 hari" | Berhasil | |
+| 2 | Menu 2 dan menu 9 saat belum ada data | Muncul "Belum ada data." tanpa error | "Belum ada data." muncul 2 kali, program tidak crash  | Berhasil | |
+| 3 | Menu 4, cari kata kunci "backend" | Data ditemukan, muncul "Ditemukan 1 data." | Baris "Magang Backend" tampil, lalu "Ditemukan 1 data." | Berhasil | Pencarian tidak peka huruf besar/kecil |
+| 4 | Menu 4, cari kata kunci "ccc" | Muncul "Tidak ada yang cocok." | "Tidak ada yang cocok."  | Berhasil | |
+| 5 | Input 3 data urutan acak (deadline +18, +3, +11 hari), lalu menu 8 urut deadline | Urutan menjadi +3, +11, +18 | Urutan tampil B-dekat, C-tengah, A-jauh | Berhasil | |
+| 6 | Menu diisi "12" lalu "abc" | Muncul pesan "Masukkan angka 0-9", program tetap jalan | Pesan "Input tidak valid. Masukkan angka 0-9." muncul 2 kali, menu tampil lagi | Berhasil | |
+| 7 | Isi tanggal 31 Februari | Ditolak dengan "Tanggal tidak valid untuk bulan tersebut", diminta ulang | "Tanggal tidak valid untuk bulan tersebut. Ulangi." lalu tahun, bulan, tanggal diminta lagi  | Berhasil | Validasi kabisat ikut diuji |
+| 8 | Deadline besok | Label KRITIS (1h) | Kolom sisa waktu menampilkan "KRITIS (1h)"  | Berhasil | |
+| 9 | Tambah data, keluar (0), jalankan lagi, menu 2 | Data tadi masih ada | Data muncul kembali dari `deadlineradar.txt`, tampil di radar dan daftar | Berhasil | |
 
 ##  9.Batasan
 - Program berbasis terminal, sehingga tidak ada notifikasi atau pengingat otomatis. Pengguna harus membuka program untuk melihat deadline.
