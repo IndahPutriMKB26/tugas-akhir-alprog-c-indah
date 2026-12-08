@@ -44,7 +44,7 @@ Saat dimulai, program memuat data dari `deadlineradar.txt` (`muatFile`) dan mena
 Variabel global: `jumlah` (data terisi) dan `idBerikut` (ID otomatis). Format file: `id|jenis|nama|instansi|hari|bulan|tahun|status|catatan`.
 
 ## 6. Pembagian fungsi
-| Fungsi (1) | Fungsi (2) |
+| Fungsi |
 |---|---|
 | 1. `bacaTeks`: baca teks satu baris | 14. `cariIndeksById`: linear search berdasarkan ID |
 | 2. `bacaInt`: baca angka dengan validasi rentang | 15. `simpanFile`: simpan data ke file |
