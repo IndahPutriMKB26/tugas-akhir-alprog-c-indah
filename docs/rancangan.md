@@ -47,6 +47,8 @@
 
 ## 4. Kode Non Final 
 
+
+```c
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -57,18 +59,19 @@
 #define MAX_NAMA    100
 #define MAX_CATATAN 200
 #define NAMA_FILE   "deadlineradar.txt"
-#define BATAS_RADAR 14   
+#define BATAS_RADAR 14
+
 typedef struct {
     int hari, bulan, tahun;
 } Tanggal;
 
 typedef struct {
     int     id;
-    int     jenis;                  
-    char    nama[MAX_NAMA];         
-    char    instansi[MAX_NAMA];    
+    int     jenis;
+    char    nama[MAX_NAMA];
+    char    instansi[MAX_NAMA];
     Tanggal deadline;
-    int     status;                 
+    int     status;
     char    catatan[MAX_CATATAN];
 } Lamaran;
 
@@ -91,6 +94,7 @@ static void bacaTeks(const char *prompt, char *buf, int ukuran) {
     for (char *p = buf; *p; p++)
         if (*p == '|') *p = '-';
 }
+
 static int bacaInt(const char *prompt, int min, int max) {
     char buf[64];
     char *akhir;
@@ -476,10 +480,11 @@ int main(void) {
     return 0;
 }
 
+'''
 ## Kendala
 
-Pada versi non-final DeadlineRadar, fitur pencarian lamaran masih membedakan huruf besar dan huruf kecil. Misalnya, data instansi tersimpan sebagai "Telkom", tetapi ketika pengguna mencari dengan kata kunci "telkom", program menampilkan pesan "Tidak ada yang cocok". Hal ini terjadi karena fungsi `strstr` membandingkan karakter apa adanya, sehingga huruf "T" dan "t" dianggap berbeda. Akibatnya, pengguna bisa mengira datanya belum tersimpan.
+Fitur pencarian lamaran masih membedakan huruf besar dan huruf kecil. Misalnya, data instansi tersimpan sebagai "Telkom", tetapi pencarian "telkom" menampilkan "Tidak ada yang cocok". Hal ini terjadi karena fungsi `strstr` membandingkan karakter apa adanya.
 
-## Upaya Perbaikan
+## 5. Upaya Perbaikan
 
-Upaya perbaikan dilakukan pada fungsi `cariLamaran()` dengan mengubah kata kunci, nama posisi, dan nama instansi menjadi huruf kecil menggunakan fungsi `tolower` sebelum dibandingkan dengan `strstr`. Pengubahan pada posisi dan instansi dilakukan pada salinannya (variabel `a` dan `b`), sehingga penulisan data asli tetap tidak berubah. Program kemudian dikompilasi dan diuji ulang. Hasilnya, pencarian dengan kata kunci "telkom", "Telkom", maupun "TELKOM" menampilkan data yang sama.
+Pada fungsi `cariLamaran()`, kata kunci serta salinan nama posisi dan instansi diubah menjadi huruf kecil dengan `tolower` sebelum dibandingkan menggunakan `strstr`.
