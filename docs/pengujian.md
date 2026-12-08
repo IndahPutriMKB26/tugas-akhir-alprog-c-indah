@@ -1,7 +1,5 @@
 # Pengujian
 
-# Pengujian
-
 | No. | Skenario / input | Hasil diharapkan | Hasil aktual | Status | Catatan |
 |---|---|---|---|---|---|
 | 1 | Alur normal: menu 1, jenis Magang, nama "Magang Backend", instansi "PT ALTO Network", deadline 13 hari lagi, lalu menu 2 | Data tersimpan dengan ID 1, tampil di daftar dengan status Belum Daftar dan sisa 13 hari | "Berhasil ditambahkan dengan ID 1." dan baris data tampil dengan sisa "13 hari" (lihat Output 1) | Berhasil | |
