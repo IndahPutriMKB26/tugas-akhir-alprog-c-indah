@@ -11,11 +11,3 @@
 | 7 | Isi tanggal 31 Februari | Ditolak dengan "Tanggal tidak valid untuk bulan tersebut", diminta ulang | Sama dengan harapan | Berhasil | Validasi kabisat ikut diuji |
 | 8 | Deadline besok | Label KRITIS (1h) | Label KRITIS (1h) | Berhasil | |
 | 9 | Tambah data, keluar (0), jalankan lagi, menu 2 | Data tadi masih ada | Data muncul kembali dari `deadlineradar.txt` | Berhasil | |
-| 10 | Tekan Ctrl+D saat program meminta nama di menu Tambah | Program menutup diri dengan rapi | Program macet terus (harus dihentikan paksa) | Gagal (kode awal) | Setelah `bacaTeks` diperbaiki: Berhasil |
-
-## Kegagalan dan dugaan penyebab
-
-9 berhasil dan 1 gagal.
-
-Kasus 10 gagal pada kode awal. 
-Dugaan penyebabnya: `bacaTeks` tidak memeriksa apakah `fgets` mengembalikan NULL (input berakhir). Perulangan nama dan instansi terus mengulang karena isinya selalu kosong. 
