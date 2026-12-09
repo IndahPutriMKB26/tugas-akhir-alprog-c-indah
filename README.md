@@ -70,7 +70,7 @@ Data contoh siap pakai ada di `data/contoh-data.txt`. Salin ke `deadlineradar.tx
 - Pernyataan penggunaan AI: [penggunaan-ai.md`]
 
 ## Video presentasi
-[link video, maksimal 3 menit]
+(https://youtu.be/6kAShl7-fHU?si=CYeG61rcSNHqCilK)
 
 ## Keterbatasan program dan sumber
 **Keterbatasan.** Tidak ada notifikasi otomatis, kapasitas 200 data, tanggal hari ini bergantung pada jam komputer, dan algoritma sorting cocok untuk data kecil.
